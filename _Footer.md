@@ -1,1 +1,1 @@
-<img src="https://octodex.github.com/images/gobbleotron.gif" weight="80%" height="80%">
+<img src="https://octodex.github.com/images/gobbleotron.gif" weight="70%" height="70%">
