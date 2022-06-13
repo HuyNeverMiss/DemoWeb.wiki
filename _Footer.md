@@ -1,91 +1,100 @@
-<html>
-<body>
-<!--StartFragment--><br class="Apple-interchange-newline">
-
-<!DOCTYPE html><html lang="en">  <head>    <meta charset="UTF-8">    <meta name="viewport" content=        "width=device-width, initial-scale=1.0">      <title>Loader Bar</title>          <link rel="stylesheet" href="style.css"></head>  <body>    <div class="loader">        <div class="loading_1"></div>        <div class="loading_2">Loading GfG...</div>    </div></body>  </html>
---
-
-
-<!--EndFragment-->
-</body>
-</html>
-<style>
-    body {
-        background-color: #262626;
-        font-family: Lato, sans-serif;
-    }
+<!DOCTYPE html>
+<html lang="en">
   
-    .loader {
-        width: 150px;
-        margin: 150px auto 70px;
-        position: relative;
-    }
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content=
+        "width=device-width, initial-scale=1.0">
   
-    .loader .loading_1 {
-        position: relative;
-        width: 100%;
-        height: 10px;
-        border: 1px solid yellowgreen;
-        border-radius: 10px;
-        animation: turn 4s linear 1.75s infinite;
-    }
-  
-    .loader .loading_1:before {
-        content: "";
-        display: block;
-        position: absolute;
-        width: 0;
-        height: 100%;
-        background-color: yellowgreen;
-        box-shadow: 10px 0px 15px 0px yellowgreen;
-        animation: load 2s linear infinite;
-    }
-  
-    .loader .loading_2 {
-        position: absolute;
-        width: 100%;
-        top: 10px;
-        color: green;
-        font-size: 22px;
-        text-align: center;
-        animation: bounce 2s linear infinite;
-    }
-  
-    @keyframes load {
-        0% {
-            width: 0%;
+    <title>Loader Bar</title>
+      
+    <style>
+        body {
+            background-color: #262626;
+            font-family: Lato, sans-serif;
         }
   
-        87.5% {
+        .loader {
+            width: 150px;
+            margin: 150px auto 70px;
+            position: relative;
+        }
+  
+        .loader .loading_1 {
+            position: relative;
             width: 100%;
-        }
-    }
-  
-    @keyframes turn {
-        0% {
-            transform: rotateY(0deg);
+            height: 10px;
+            border: 1px solid yellowgreen;
+            border-radius: 10px;
+            animation: turn 4s linear 1.75s infinite;
         }
   
-        6.25%,
-        50% {
-            transform: rotateY(180deg);
+        .loader .loading_1:before {
+            content: "";
+            display: block;
+            position: absolute;
+            width: 0;
+            height: 100%;
+            background-color: yellowgreen;
+            box-shadow: 10px 0px 15px 0px yellowgreen;
+            animation: load 2s linear infinite;
         }
   
-        56.25%,
-        100% {
-            transform: rotateY(360deg);
-        }
-    }
-  
-    @keyframes bounce {
-  
-        0%,
-        100% {
+        .loader .loading_2 {
+            position: absolute;
+            width: 100%;
             top: 10px;
+            color: green;
+            font-size: 22px;
+            text-align: center;
+            animation: bounce 2s linear infinite;
         }
   
-        12.5% {
-            top: 30px;
+        @keyframes load {
+            0% {
+                width: 0%;
+            }
+  
+            87.5% {
+                width: 100%;
+            }
         }
-    }
-</style>
+  
+        @keyframes turn {
+            0% {
+                transform: rotateY(0deg);
+            }
+  
+            6.25%,
+            50% {
+                transform: rotateY(180deg);
+            }
+  
+            56.25%,
+            100% {
+                transform: rotateY(360deg);
+            }
+        }
+  
+        @keyframes bounce {
+  
+            0%,
+            100% {
+                top: 10px;
+            }
+  
+            12.5% {
+                top: 30px;
+            }
+        }
+    </style>
+</head>
+  
+<body>
+    <div class="loader">
+        <div class="loading_1"></div>
+        <div class="loading_2">Loading GfG...</div>
+    </div>
+</body>
+  
+</html>
